@@ -1,0 +1,16 @@
+﻿<Page x:Class="TechTypers.Views.Games.FallingLettersView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Falling Letters"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Falling Letters" FontSize="28" FontWeight="Bold" Foreground="{DynamicResource TextBrush}"/>
+            <TextBlock x:Name="LivesText" Text="Lives: 10" FontSize="18" Foreground="{DynamicResource TextBrush}" Margin="0,20,0,5"/>
+            <TextBlock x:Name="ScoreText" Text="Score: 0" FontSize="18" Foreground="{DynamicResource TextBrush}" Margin="0,5"/>
+            <TextBlock x:Name="TimerText" Text="Time: 01:00" FontSize="18" Foreground="{DynamicResource TextBrush}" Margin="0,5"/>
+            <TextBlock x:Name="CurrentLetterText" Text="Current: A" FontSize="24" Foreground="{DynamicResource AccentBrush}" Margin="0,20,0,0"/>
+        </StackPanel>
+    </Grid>
+</Page>

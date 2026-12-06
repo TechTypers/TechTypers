@@ -1,0 +1,16 @@
+<Page x:Class="TechTypers.Views.Test.TestMenuView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Test"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <StackPanel Margin="40" VerticalAlignment="Center" HorizontalAlignment="Center">
+        <TextBlock Text="Test" FontSize="28" FontWeight="Bold"
+                   Foreground="{DynamicResource TextBrush}" Margin="0,0,0,30"/>
+
+        <Button Content="Home Row Foundation" Style="{DynamicResource CardButtonStyle}" Width="250" Margin="0,5" Click="Stage_Click"/>
+        <Button Content="Top Row" Style="{DynamicResource CardButtonStyle}" Width="250" Margin="0,5" Click="Stage_Click"/>
+        <Button Content="Bottom Row" Style="{DynamicResource CardButtonStyle}" Width="250" Margin="0,5" Click="Stage_Click"/>
+        <Button Content="Complete Alphabet" Style="{DynamicResource CardButtonStyle}" Width="250" Margin="0,5" Click="Stage_Click"/>
+    </StackPanel>
+</Page>

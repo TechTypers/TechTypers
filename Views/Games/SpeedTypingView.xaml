@@ -1,0 +1,16 @@
+﻿<Page x:Class="TechTypers.Views.Games.SpeedTypingView"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Speed Typing"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <Grid Margin="20">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="Speed Typing" FontSize="28" FontWeight="Bold" Foreground="{DynamicResource TextBrush}"/>
+            <TextBlock x:Name="TimerText" Text="Time Left: 01:00" FontSize="18" Foreground="{DynamicResource TextBrush}" Margin="0,20,0,5"/>
+            <TextBlock x:Name="WpmText" Text="WPM: --" FontSize="18" Foreground="{DynamicResource TextBrush}" Margin="0,5"/>
+            <TextBlock x:Name="AccuracyText" Text="Accuracy: --" FontSize="18" Foreground="{DynamicResource TextBrush}" Margin="0,5"/>
+            <TextBlock x:Name="DistanceText" Text="Distance: 0" FontSize="20" Foreground="{DynamicResource AccentBrush}" Margin="0,20,0,0"/>
+        </StackPanel>
+    </Grid>
+</Page>
